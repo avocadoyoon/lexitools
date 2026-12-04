@@ -2,7 +2,7 @@
 
 Small Python scripts for a multilingual speech study (Spanish–Basque): questionnaire cleaning, and shared-vocabulary counts.
 
-> **All data in this repository is synthetic. No real participant data is included.**
+> **All data in this repository is synthetic. No real participant data is included.** → ```data.zip```
 
 ## Setup
 
